@@ -13,13 +13,13 @@ Lay down the backbeat and add ghost notes. Select the last two beats to try a di
 
 [Download Community Edition](https://hannes-software.com/drum-weave/download/) · [Watch demo](https://hannes-software.com/watch/drum-weave/) · [Product guide](https://hannes-software.com/drum-weave/) · [Help](https://hannes-software.com/drum-weave/help/) · [Report a bug](https://github.com/hannes-wan/drum-weave-official/issues/new?template=bug_report.yml)
 
-## Download Drum Weave 0.1.4
+## Download Drum Weave 0.1.5
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [drum-weave-0.1.4-linux-x64.AppImage](https://github.com/hannes-wan/drum-weave-official/releases/download/v0.1.4/drum-weave-0.1.4-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [drum-weave-0.1.4-macos-universal.dmg](https://github.com/hannes-wan/drum-weave-official/releases/download/v0.1.4/drum-weave-0.1.4-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [drum-weave-0.1.4-windows-x64-setup.exe](https://github.com/hannes-wan/drum-weave-official/releases/download/v0.1.4/drum-weave-0.1.4-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [drum-weave-0.1.5-linux-x64.AppImage](https://github.com/hannes-wan/drum-weave-official/releases/download/v0.1.5/drum-weave-0.1.5-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [drum-weave-0.1.5-macos-universal.dmg](https://github.com/hannes-wan/drum-weave-official/releases/download/v0.1.5/drum-weave-0.1.5-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [drum-weave-0.1.5-windows-x64-setup.exe](https://github.com/hannes-wan/drum-weave-official/releases/download/v0.1.5/drum-weave-0.1.5-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/drum-weave/download/).
 
@@ -84,19 +84,19 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### Stick height and ghost notes
 
-![Stick height and ghost notes — Drum Weave](https://images.hannes-software.com/assets/drum-weave/screenshots/performance-3ec0892a05.webp)
+![Stick height and ghost notes — Drum Weave](https://images.hannes-software.com/assets/drum-weave/screenshots/performance-ffa6deaa50.webp)
 
 Lower the stick height for a softer verse. Add quiet snare hits between the accents to keep the groove moving.
 
 ### A different ending
 
-![A different ending — Drum Weave](https://images.hannes-software.com/assets/drum-weave/screenshots/new-ending-2a735e7d09.webp)
+![A different ending — Drum Weave](https://images.hannes-software.com/assets/drum-weave/screenshots/new-ending-e13833fe15.webp)
 
 Drag across the last two beats in the grid, then ask for a new performance. The rest of the phrase stays in place.
 
 ### Compare two fills
 
-![Compare two fills — Drum Weave](https://images.hannes-software.com/assets/drum-weave/screenshots/second-take-8daab42230.webp)
+![Compare two fills — Drum Weave](https://images.hannes-software.com/assets/drum-weave/screenshots/second-take-ee1d5793b6.webp)
 
 Copy A to B and edit B. Switch between the two takes to hear the change over the same chords.
 
